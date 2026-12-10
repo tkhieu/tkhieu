@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">Hieu Tran&#39;s GitHub Stats, Rank: A-</title>
-        <desc id="descId">Total Stars Earned: 10, Total Commits  (last year) : 11657, Total PRs: 2878, Total Issues: 459, Contributed to (last year): 30</desc>
+        <desc id="descId">Total Stars Earned: 10, Total Commits  (last year) : 11700, Total PRs: 2887, Total Issues: 459, Contributed to (last year): 30</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 74.16932035885432;
+        stroke-dashoffset: 74.16932035885429;
       }
     }
   
